@@ -464,7 +464,7 @@ const config: () => EditorConfig = () => ({
   avoidDefaults: true,
   clearStyles: false,
   listenToEl: [],
-  cssIcons: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css',
+  cssIcons: 'https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css',
   icons: {
     /* eslint-disable max-len */
     close:
